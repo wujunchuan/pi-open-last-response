@@ -6,10 +6,24 @@ A local Pi extension that writes the latest completed assistant response to a te
 
 Long assistant replies are inconvenient to scroll through inside the Pi TUI. `/open-last` lets you read the newest reply in Cursor, VS Code, Zed, Sublime, or your configured editor without manually copying and pasting.
 
-## Install locally
+## Install
+
+From npm:
 
 ```bash
-pi install /Users/john/Project/Private/pi-open-last-response
+pi install npm:pi-open-last-response
+```
+
+From GitHub:
+
+```bash
+pi install git:github.com/wujunchuan/pi-open-last-response
+```
+
+For local development:
+
+```bash
+pi install /Users/john/Project/Github/pi-open-last-response
 ```
 
 Then reload Pi:
@@ -70,9 +84,9 @@ npm install
 npm run check
 ```
 
-## Publish later
+## Pi package
 
-This repository is already a Pi package because `package.json` contains:
+This repository is a Pi package because `package.json` contains:
 
 ```json
 {
@@ -80,12 +94,6 @@ This repository is already a Pi package because `package.json` contains:
     "extensions": ["./src/index.ts"]
   }
 }
-```
-
-After pushing to GitHub, it can be installed with:
-
-```bash
-pi install git:github.com/<you>/pi-open-last-response
 ```
 
 ## License
