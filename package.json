@@ -1,0 +1,31 @@
+{
+  "name": "pi-open-last-response",
+  "version": "0.1.0",
+  "description": "Pi extension that opens the latest assistant response in an external editor.",
+  "type": "module",
+  "private": true,
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-extension",
+    "assistant-response",
+    "editor"
+  ],
+  "license": "MIT",
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  },
+  "scripts": {
+    "check": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "^0.80.7",
+    "@types/node": "^24.0.0",
+    "typescript": "^5.8.0"
+  }
+}
